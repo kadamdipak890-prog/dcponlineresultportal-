@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MADHWAI JUNIOR COLLEGE OF SCIENCE, LASALGAON - Result Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="watermark">MADHWAI JUNIOR COLLEGE OF SCIENCE</div>
+
+  <header>
+    <h1>MADHWAI JUNIOR COLLEGE OF SCIENCE, LASALGAON</h1>
+    <h2>ONLINE RESULT PORTAL</h2>
+  </header>
+
+  <section id="controls">
+    <div class="select-group">
+      <label for="classSelect"><strong>Select Class:</strong></label>
+      <select id="classSelect">
+        <option value="">-- Select Class --</option>
+        <option value="11th">11th</option>
+        <option value="12th">12th</option>
+      </select>
+    </div>
+
+    <div class="search-group">
+      <input type="text" id="seatInput" placeholder="Enter Seat Number (e.g. D001)">
+      <button onclick="showResult()">Show Result</button>
+    </div>
+  </section>
+
+  <section id="result-section" class="hidden">
+    <div class="student-info">
+      <p><strong style="color:#0047AB;">Name:</strong> <span id="studentName"></span></p>
+      <p><strong>Class:</strong> <span id="studentClass"></span></p>
+      <p><strong>Seat Number:</strong> <span id="studentRoll"></span></p>
+    </div>
+
+    <table id="resultTable">
+      <tr>
+        <th>Subject</th>
+        <th>Obtained Marks</th>
+        <th>Total Marks</th>
+        <th>Percentage</th>
+        <th>Rank</th>
+      </tr>
+    </table>
+  </section>
+
+  <footer>
+    <p id="result-published">Result Published on: 09 Nov 2025, 10:45 AM</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
